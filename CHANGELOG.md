@@ -4,6 +4,17 @@ All notable changes to this project are documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- Text slips can use `<font size='tall|wide|big'>`, `<u>` and `<font color='bg-black'>`, and bold applies to the words inside the tag, not the whole line
+- A line holding only `<font darkness='1|2'></font>` makes the rest of the slip darker (1: all text bold, 2: bold and double strike). It is not printed
+
+### Notes
+
+- An older agent ignores every `<font>` tag, so slips that use these tags still print there, only in plain size
+
 ## [1.2.1] - 2026-06-21
 
 ### Fixed
